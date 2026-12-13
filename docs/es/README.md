@@ -36,5 +36,5 @@ Transforma tu página Nueva Pestaña con una interfaz moderna y rica en caracter
 
 ---
 
-**Versión**: 1.0.0  
+**Versión**: 1.0.1
 **Última actualización**: 2026-06-09

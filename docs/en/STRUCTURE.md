@@ -273,5 +273,5 @@ Total: ~4000 lines of code (fully functional extension)
 
 ---
 
-**Version**: 1.0.0  
+**Version**: 1.0.1
 **Last Updated**: 2026-06-09

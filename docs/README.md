@@ -190,5 +190,5 @@ All markdown files use:
 
 ---
 
-**AuraTab v1.0.0** - Modern New Tab Extension  
+**AuraTab v1.0.1** - Modern New Tab Extension
 **Documentation complete and ready to use!**

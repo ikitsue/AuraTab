@@ -230,12 +230,26 @@ Dictionary containing all UI strings in 5 languages.
    - `chrome.runtime.onMessage` → Inter-script communication
 
 2. **External APIs:**
+   - **Google Suggest** → Receives the text typed into the search field when suggestions are requested
    - **Open-Meteo** → Free weather data (no API key needed)
-   - **Nominatim** → Free geocoding (OpenStreetMap)
+   - **Nominatim** → Geocodes the selected city and country (OpenStreetMap)
 
 3. **Web APIs:**
    - `Intl.DateTimeFormat` → Locale-aware date/time formatting with timezone support
    - `localStorage` → Client-side storage (via Chrome API)
+
+### Privacy and external requests
+
+- Browsing statistics, settings, and custom wallpapers are stored in the browser profile with `chrome.storage.local`; AuraTab does not upload this local data to an AuraTab server.
+- Search suggestions send the text being typed to Google.
+- When weather is used, the selected city and country are sent to Nominatim, and the resulting coordinates are sent to Open-Meteo.
+- Submitting a search sends the query to the selected search engine.
+- Third-party providers may process requests under their own privacy policies. AuraTab has no backend or analytics service.
+- The `tabs` and `webNavigation` permissions are used to record browsing statistics locally. Network host access is limited to the listed API providers.
+
+### Known limitation
+
+Tab sound controls are present, but sound playback is not currently connected to a page playback listener. Tab sounds may not play in this version.
 
 ### Modifying the Code
 
@@ -319,5 +333,5 @@ this.settings = {
 
 ---
 
-**Version**: 1.0.0  
+**Version**: 1.0.1
 **Last Updated**: 2026-06-09

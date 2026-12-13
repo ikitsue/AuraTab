@@ -58,4 +58,4 @@ AuraTab/
 
 Pour plus de détails, consultez le [README détaillé](README.md) ou la [structure complète en anglais](../en/STRUCTURE.md).
 
-**Version**: 1.0.0
+**Version**: 1.0.1

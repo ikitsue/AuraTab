@@ -47,14 +47,38 @@ Transforma tu página Nueva Pestaña con una interfaz moderna y rica en caracter
 
 ## ✨ Features / Fonctionnalités
 
-✅ Dynamic wallpapers with custom uploads  
-✅ Real-time weather based on location  
-✅ Multi-timezone support (45+ cities)  
-✅ Customizable quick shortcuts  
-✅ 5 languages support (EN, FR, RU, ES, ZH)  
-✅ Multiple search engines  
-✅ Privacy-first design  
-✅ No tracking or data collection  
+- Dynamic wallpapers with custom uploads
+- Weather based on the selected location
+- Multi-timezone support (45+ cities)
+- Customizable quick shortcuts
+- Five languages (EN, FR, RU, ES, ZH)
+- Multiple search engines
+- Browsing statistics and settings stored locally
+- No ads or analytics
+
+---
+
+## Privacy and External Services
+
+AuraTab stores browsing statistics, settings, and custom wallpapers in `chrome.storage.local`. The extension does not upload that local data to an AuraTab server.
+
+Some optional features contact third-party services:
+
+- Search suggestions send the text being typed to Google.
+- Weather lookup sends the selected city and country to Nominatim for geocoding, then sends the resulting coordinates to Open-Meteo.
+- Submitting a search sends the query to the search engine selected in settings.
+
+These providers may process requests under their own privacy policies. AuraTab has no backend or analytics service.
+
+## Permissions
+
+- `tabs` and `webNavigation` observe tab activity so browsing statistics can be recorded locally.
+- `storage` saves statistics, settings, and custom wallpapers in the browser profile.
+- Network host access is limited to Google Suggest, Nominatim, and Open-Meteo for the optional features described above.
+
+## Known Limitation
+
+Tab sound controls are present, but sound playback is not currently connected to a page playback listener. Tab sounds may not play in this version.
 
 ---
 

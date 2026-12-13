@@ -164,5 +164,5 @@ Dictionnaire contenant tous les textes d'interface en 5 langues.
 
 ---
 
-**Version**: 1.0.0  
+**Version**: 1.0.1
 **Dernière mise à jour**: 2026-06-09

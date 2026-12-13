@@ -32,4 +32,4 @@ AuraTab/
 
 Para más detalles, consulte el [README detallado](README.md).
 
-**Versión**: 1.0.0
+**Versión**: 1.0.1

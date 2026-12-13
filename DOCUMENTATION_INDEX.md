@@ -218,5 +218,5 @@ All documentation is provided under the same license as the project (MIT License
 
 ---
 
-**AuraTab v1.0.0** - Modern New Tab Extension  
+**AuraTab v1.0.1** - Modern New Tab Extension
 For questions or contributions, please refer to the main [README.md](/README.md).

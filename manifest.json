@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "AuraTab - New Tab & Sounds",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Customize your new tab with dynamic browser backgrounds",
   "author": "AuraTab Team",
   
@@ -12,13 +12,15 @@
   ],
   
   "host_permissions": [
-    "<all_urls>"
+    "https://suggestqueries.google.com/*",
+    "https://nominatim.openstreetmap.org/*",
+    "https://api.open-meteo.com/*"
   ],
   
   "action": {
     "default_popup": "popup.html",
     "default_title": "AuraTab Settings",
-    "default_icons": {
+    "default_icon": {
       "16": "images/icon16.png",
       "48": "images/icon48.png",
       "128": "images/icon128.png"
@@ -37,18 +39,5 @@
   
   "background": {
     "service_worker": "background.js"
-  },
-  
-  "web_accessible_resources": [
-    {
-      "resources": [
-        "sounds/*",
-        "wallpapers/*",
-        "images/*",
-        "translations.json",
-        "i18n.js"
-      ],
-      "matches": ["<all_urls>"]
-    }
-  ]
+  }
 }

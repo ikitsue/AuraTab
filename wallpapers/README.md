@@ -250,4 +250,4 @@ fileInput.addEventListener('change', (event) => {
 ---
 
 **Last Updated**: 2026-06-09  
-**AuraTab v1.0.0**
+**AuraTab v1.0.1**
